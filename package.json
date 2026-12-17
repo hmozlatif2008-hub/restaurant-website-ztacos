@@ -1,0 +1,26 @@
+{
+  "name": "z-tacos",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "node scripts/build.mjs",
+    "preview": "php -d session.save_path=backend/storage/sessions -S 127.0.0.1:18081 -t . scripts/preview-router.php",
+    "api": "php -S 127.0.0.1:18080 -t backend/public backend/public/router.php"
+  },
+  "dependencies": {
+    "@babel/core": "^7.29.7",
+    "@babel/plugin-transform-react-jsx": "^7.29.7",
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@vitejs/plugin-react": "^4.7.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.8.2",
+    "rollup": "^4.65.0",
+    "terser": "^5.51.2",
+    "vite": "^6.4.1"
+  }
+}

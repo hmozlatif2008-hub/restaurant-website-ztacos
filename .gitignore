@@ -1,0 +1,11 @@
+node_modules/
+.npm-cache/
+dist/
+.env
+backend/storage/*.sqlite
+backend/storage/*
+!backend/storage/.htaccess
+!backend/storage/.gitkeep
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+*.log
